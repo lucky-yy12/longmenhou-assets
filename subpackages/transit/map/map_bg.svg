@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 960" width="680" height="960">
+<path d="M 0 80 C 140 130, 320 50, 500 100 S 660 90, 680 70 L 680 0 L 0 0 Z" fill="#A9C7DC" />
+<path d="M 20,107.5 L 50,109.0 L 80,106.8 L 110,103.0 L 140,101.0 L 170,102.7 L 200,106.5 L 230,108.9 L 260,107.8 L 290,104.0 L 320,101.2 L 350,101.9 L 380,105.4 L 410,108.6 L 440,108.5 L 470,105.2 L 500,101.7 L 530,101.3 L 560,104.3 L 590,107.9 L 620,108.9 L 650,106.3" stroke="#FFFFFF" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M 20,135.9 L 50,134.2 L 80,128.7 L 110,124.4 L 140,125.2 L 170,130.5 L 200,135.3 L 230,135.2 L 260,130.3 L 290,125.1 L 320,124.4 L 350,128.8 L 380,134.3 L 410,135.8 L 440,132.0 L 470,126.3 L 500,124.0 L 530,127.2 L 560,133.0 L 590,136.0 L 620,133.5 L 650,127.8" stroke="#FFFFFF" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M 20,158.5 L 50,155.3 L 80,151.8 L 110,151.2 L 140,154.1 L 170,157.8 L 200,158.9 L 230,156.4 L 260,152.6 L 290,151.0 L 320,153.1 L 350,156.9 L 380,159.0 L 410,157.4 L 440,153.6 L 470,151.1 L 500,152.2 L 530,155.9 L 560,158.8 L 590,158.2 L 620,154.7 L 650,151.5" stroke="#FFFFFF" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M 20,182.2 L 50,176.5 L 80,174.0 L 110,177.0 L 140,182.8 L 170,186.0 L 200,183.7 L 230,178.0 L 260,174.2 L 290,175.7 L 320,181.2 L 350,185.6 L 380,184.8 L 410,179.6 L 440,174.8 L 470,174.7 L 500,179.5 L 530,184.8 L 560,185.6 L 590,181.3 L 620,175.8 L 650,174.1" stroke="#FFFFFF" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M 20,203.7 L 50,201.1 L 80,202.1 L 110,205.7 L 140,208.7 L 170,208.3 L 200,204.8 L 230,201.5 L 260,201.4 L 290,204.6 L 320,208.1 L 350,208.8 L 380,206.0 L 410,202.2 L 440,201.1 L 470,203.5 L 500,207.3 L 530,209.0 L 560,207.0 L 590,203.2 L 620,201.0 L 650,202.5" stroke="#FFFFFF" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M 240 90 L 260 95 L 268 110 L 234 110 L 240 90 M 248 90 L 248 78" stroke="#3F5E73" stroke-width="1.5" fill="#3F5E73" opacity="0.8"/>
+<path d="M 40 120 Q 60 100, 80 110 Q 110 90, 150 105 Q 200 95, 260 110 Q 340 95, 420 115 Q 510 100, 580 125 Q 640 145, 645 220 Q 660 320, 645 430 Q 660 540, 640 660 Q 645 770, 600 850 Q 540 920, 460 925 Q 360 935, 260 925 Q 160 930, 100 880 Q 50 820, 45 700 Q 30 580, 45 460 Q 30 340, 40 240 Q 35 170, 40 120 Z" fill="#F4F3F0" stroke="#C5C0B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="174,823 165.64731720134495,839.7053655973101 182.35268279865505,839.7053655973101" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="310,848 305.0185876002592,857.9628247994816 314.9814123997408,857.9628247994816" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="164,906 155.65226062986102,922.695478740278 172.34773937013898,922.695478740278" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="618,831 610.4932419302854,846.0135161394293 625.5067580697146,846.0135161394293" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="92,823 87.27530665677509,832.4493866864499 96.72469334322491,832.4493866864499" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="298,884 290.4286951173201,899.1426097653598 305.5713048826799,899.1426097653598" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="263,911 255.16064714843466,926.6787057031306 270.8393528515653,926.6787057031306" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="618,873 612.5655325165721,883.8689349668558 623.4344674834279,883.8689349668558" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="344,923 334.9319182035596,941.1361635928808 353.0680817964404,941.1361635928808" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="223,909 216.43335937034038,922.1332812593192 229.56664062965962,922.1332812593192" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="344,839 338.5942429321975,849.811514135605 349.4057570678025,849.811514135605" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="404,833 399.2806232770712,842.4387534458576 408.7193767229288,842.4387534458576" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="159,865 150.05403154845422,882.8919369030915 167.94596845154578,882.8919369030915" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="330,923 325.5566775196307,931.8866449607386 334.4433224803693,931.8866449607386" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="530,888 525.1009734880221,897.798053023956 534.8990265119779,897.798053023956" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="447,830 439.7085724648699,844.5828550702602 454.2914275351301,844.5828550702602" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="430,893 424.7231838945627,903.5536322108746 435.2768161054373,903.5536322108746" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="131,825 123.09692541602082,840.8061491679583 138.90307458397916,840.8061491679583" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="356,830 347.01022076231516,847.9795584753697 364.98977923768484,847.9795584753697" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="163,868 157.24334782258347,879.513304354833 168.75665217741653,879.513304354833" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="433,840 426.72698658414544,852.5460268317091 439.27301341585456,852.5460268317091" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="274,905 268.30492419652495,916.3901516069501 279.69507580347505,916.3901516069501" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="133,897 125.24412158609647,912.5117568278071 140.75587841390353,912.5117568278071" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="606,913 600.429058819152,924.1418823616959 611.570941180848,924.1418823616959" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="533,868 527.288292170008,879.4234156599839 538.711707829992,879.4234156599839" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="284,907 277.9840166872742,919.0319666254516 290.0159833127258,919.0319666254516" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="117,849 108.19790547356187,866.6041890528762 125.80209452643813,866.6041890528762" fill="#5C7A4F" opacity="0.55"/>
+<polygon points="383,871 377.3006510945361,882.3986978109278 388.6993489054639,882.3986978109278" fill="#5C7A4F" opacity="0.55"/>
+<path d="M 60 270 Q 180 290, 290 360 Q 360 410, 460 470 Q 540 540, 600 650 Q 580 740, 540 800" stroke="#D9C9A6" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.55"/>
+<path d="M 80 250 Q 220 280, 300 350 T 520 480 Q 600 530, 620 640" stroke="#5BAE9A" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="0"/>
+<path d="M 300 350 Q 380 460, 280 580 T 380 780 Q 460 820, 580 760" stroke="#4F9E8B" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="8 6"/>
+<circle cx="80" cy="250" r="9" fill="#FFFFFF" stroke="#5BAE9A" stroke-width="3"/>
+<circle cx="80" cy="250" r="3.2" fill="#5BAE9A"/>
+<circle cx="300" cy="350" r="9" fill="#FFFFFF" stroke="#6FBFAD" stroke-width="3"/>
+<circle cx="300" cy="350" r="3.2" fill="#6FBFAD"/>
+<circle cx="520" cy="480" r="9" fill="#FFFFFF" stroke="#5BAE9A" stroke-width="3"/>
+<circle cx="520" cy="480" r="3.2" fill="#5BAE9A"/>
+<circle cx="620" cy="640" r="9" fill="#FFFFFF" stroke="#5BAE9A" stroke-width="3"/>
+<circle cx="620" cy="640" r="3.2" fill="#5BAE9A"/>
+<circle cx="280" cy="580" r="9" fill="#FFFFFF" stroke="#4F9E8B" stroke-width="3"/>
+<circle cx="280" cy="580" r="3.2" fill="#4F9E8B"/>
+<circle cx="380" cy="780" r="9" fill="#FFFFFF" stroke="#4F9E8B" stroke-width="3"/>
+<circle cx="380" cy="780" r="3.2" fill="#4F9E8B"/>
+<circle cx="580" cy="760" r="9" fill="#FFFFFF" stroke="#4F9E8B" stroke-width="3"/>
+<circle cx="580" cy="760" r="3.2" fill="#4F9E8B"/>
+<circle cx="220" cy="240" r="16" fill="#FFFFFF" stroke="#5BAE9A" stroke-width="3"/>
+<text x="220" y="246" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🏠</text>
+<circle cx="350" cy="380" r="16" fill="#FFFFFF" stroke="#4F9E8B" stroke-width="3"/>
+<text x="350" y="386" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🏠</text>
+<circle cx="480" cy="320" r="16" fill="#FFFFFF" stroke="#6FBFAD" stroke-width="3"/>
+<text x="480" y="326" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🏠</text>
+<circle cx="540" cy="500" r="16" fill="#FFFFFF" stroke="#5BAE9A" stroke-width="3"/>
+<text x="540" y="506" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🎨</text>
+<circle cx="610" cy="660" r="16" fill="#FFFFFF" stroke="#4F9E8B" stroke-width="3"/>
+<text x="610" y="666" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🎨</text>
+<circle cx="290" cy="360" r="16" fill="#FFFFFF" stroke="#6FBFAD" stroke-width="3"/>
+<text x="290" y="366" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🎨</text>
+<circle cx="260" cy="600" r="16" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+<text x="260" y="606" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🍵</text>
+<circle cx="370" cy="800" r="16" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+<text x="370" y="806" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🍵</text>
+<circle cx="570" cy="780" r="16" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+<text x="570" y="786" text-anchor="middle" font-size="18" font-family="Apple Color Emoji, Segoe UI Emoji">🍵</text>
+<text x="340.0" y="944" text-anchor="middle" font-size="14" fill="#9B958A" font-family="PingFang SC, serif">龙 门 后 · 园 区 地 图</text>
+</svg>
